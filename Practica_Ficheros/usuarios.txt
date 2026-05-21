@@ -1,0 +1,6 @@
+Nombre: Berta | Edad: 18 años | Correo: berta.arenas@gmail.com
+Nombre: Yago | Edad: 18 años | Correo: yago18@gmail.com
+Nombre: Berta | Edad: 18 años | Correo: berta.arenas2007@gmail.com
+Nombre: Berta | Edad: 18 años | Correo: berta.arenas2007@gmail.com
+Nombre: Yago | Edad: -9 años | Correo: yago@gmail.com
+Nombre: bertaarenas | Edad: 18 años | Correo: bertaarenas@gmail.com
